@@ -47,6 +47,7 @@ conda activate flightmare
 pip install tensorflow-gpu==1.14
 pip install scikit-build
 pip install "opencv-python==4.5.5.64"
+pip install ruamel.yaml=0.16
 ```
 
 # install flightlib
