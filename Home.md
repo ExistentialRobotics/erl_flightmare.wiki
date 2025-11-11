@@ -5,7 +5,6 @@ See original repository https://github.com/uzh-rpg/flightmare for official updat
 for use on Ubuntu22.04, we need to build the following package from source:
 
 ## zmqpp
-https://github.com/zeromq/zmqpp
 
 ### Install prerequisites
 ```bash
@@ -23,6 +22,35 @@ make check
 sudo make install
 make installcheck
 ```
+#install flightlib
+```bash
+sudo apt-get update && apt-get install -y --no-install-recommends \
+   build-essential \
+   cmake \
+   libzmqpp-dev \
+   libopencv-dev 
+```
+## Install Miniconda 
+```bash
+cd
+wget https://repo.anaconda.com/miniconda/Miniconda3-latest-Linux-x86_64.sh
+bash ~/Miniconda3-latest-Linux-x86_64.sh
+```
+# setup flightmare conda
+```bash
+conda create --name flightmare python=3.6
+conda activate flightmare
+```
 
-# opencv install
+# install dependencies 
+```bash
+pip install tensorflow-gpu==1.14
+pip install scikit-build
 pip install "opencv-python==4.5.5.64"
+```
+
+# install flightlib
+```bash
+cd flightmare/flightlib
+pip install .
+```
