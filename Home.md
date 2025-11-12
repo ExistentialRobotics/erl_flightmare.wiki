@@ -49,8 +49,9 @@ pip install ruamel.yaml==0.16
 ```
 ## set flightmare Path
 ```bash
-echo 'export FLIGHTMARE_PATH=<path/to/erl_flightmare>' >> ~/.bashrc
+export FLIGHTMARE_PATH=<path/to/erl_flightmare>
 ```
+And add this to your bashrc if you would like it to persist.
 ## install flightlib
 ```bash
 cd erl_flightmare/flightlib
