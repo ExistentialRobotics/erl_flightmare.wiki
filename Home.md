@@ -17,6 +17,7 @@ git clone https://github.com/zeromq/zmqpp
 ```bash
 cd zmqpp
 make
+make client
 make check
 sudo make install
 make installcheck
