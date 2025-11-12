@@ -48,8 +48,9 @@ pip install opencv-python==4.5.5.64
 pip install ruamel.yaml==0.16
 ```
 ## set flightmare Path
+```bash
 echo 'export FLIGHTMARE_PATH=<path/to/erl_flightmare>' >> ~/.bashrc
-
+```
 ## install flightlib
 ```bash
 cd erl_flightmare/flightlib
