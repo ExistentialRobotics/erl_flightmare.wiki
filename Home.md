@@ -22,12 +22,11 @@ make check
 sudo make install
 make installcheck
 ```
-#install flightlib
+# install flightlib
 ```bash
-sudo apt-get update && apt-get install -y --no-install-recommends \
+sudo apt-get update && sudo apt-get install -y --no-install-recommends \
    build-essential \
    cmake \
-   libzmqpp-dev \
    libopencv-dev 
 ```
 ## Install Miniconda 
