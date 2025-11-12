@@ -51,6 +51,6 @@ pip install ruamel.yaml==0.16
 
 # install flightlib
 ```bash
-cd flightmare/flightlib
+cd erl_flightmare/flightlib
 pip install .
 ```
