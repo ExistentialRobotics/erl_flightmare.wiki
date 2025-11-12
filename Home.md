@@ -57,3 +57,6 @@ And add this to your bashrc if you would like it to persist.
 cd erl_flightmare/flightlib
 pip install .
 ```
+
+## notes
+depending on your system you may have to copy the libzmqpp files from `/usr/local/lib/` to `/usr/lib/`
