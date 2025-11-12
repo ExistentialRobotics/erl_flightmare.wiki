@@ -5,7 +5,6 @@ See original repository https://github.com/uzh-rpg/flightmare for official updat
 for use on Ubuntu22.04, we need to build the following package from source:
 
 ## zmqpp
-
 ### Install prerequisites
 ```bash
 sudo apt install libsodium-dev libzmq3-dev
@@ -22,7 +21,7 @@ make check
 sudo make install
 make installcheck
 ```
-# install flightlib
+## install other dependencies
 ```bash
 sudo apt-get update && sudo apt-get install -y --no-install-recommends \
    build-essential \
@@ -35,21 +34,23 @@ cd
 wget https://repo.anaconda.com/miniconda/Miniconda3-latest-Linux-x86_64.sh
 bash ~/Miniconda3-latest-Linux-x86_64.sh
 ```
-# setup flightmare conda
+## setup flightmare conda
 ```bash
 conda create --name flightmare python=3.6
 conda activate flightmare
 ```
 
-# install dependencies 
+## install dependencies 
 ```bash
 pip install tensorflow-gpu==1.14
 pip install scikit-build
 pip install opencv-python==4.5.5.64
 pip install ruamel.yaml==0.16
 ```
+## set flightmare Path
+echo 'export FLIGHTMARE_PATH=<path/to/erl_flightmare>' >> ~/.bashrc
 
-# install flightlib
+## install flightlib
 ```bash
 cd erl_flightmare/flightlib
 pip install .
