@@ -59,5 +59,21 @@ cd erl_flightmare/flightlib
 pip install .
 ```
 
+## install flightrl (optional)
+```bash
+cd ../flightrl
+pip install .
+```
+
+## Flightmare Unity Rendering
+
+download from official flightmare releases [link](https://github.com/uzh-rpg/flightmare/releases/tag/0.0.5).
+
+```bash
+cd ../flightrender
+mv ~/Downloads/RPG_Flightmare.tar.xz . 
+tar xvf RPG_Flightmare.tar.xz
+```
+
 ## notes
 depending on your system you may have to copy the libzmqpp files from `/usr/local/lib/` to `/usr/lib/`
