@@ -77,3 +77,11 @@ tar xvf RPG_Flightmare.tar.xz
 
 ## notes
 depending on your system you may have to copy the libzmqpp files from `/usr/local/lib/` to `/usr/lib/`
+
+# Install for use with cpp
+```bash
+cd flightlib/build
+cmake ..
+make -j
+sudo make install
+```
