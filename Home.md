@@ -7,7 +7,7 @@ for use on Ubuntu22.04, we need to build the following package from source:
 ## zmqpp
 ### Install prerequisites
 ```bash
-sudo apt install libsodium-dev libzmq3-dev
+sudo apt install libsodium-dev libzmq3-dev nlohmann-json3-dev
 ```
 ### clone zmqpp
 ```bash
